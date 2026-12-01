@@ -193,3 +193,4 @@ Everything you read on the site is in `src/content/site.ts`: the name, navigatio
 about text and the contact email. Colours are tokens at the top of `src/styles/global.css`.
 Once you connect your own domain, set `SITE.url` there too (search engines then see that
 address).
+Tue Dec  1 05:06:48 AM UTC 2026
