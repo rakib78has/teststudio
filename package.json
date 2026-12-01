@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "prisma generate && astro dev",
-    "build": "echo QA-forced-build-failure; exit 1",
+    "build": "prisma generate && astro build",
     "preview": "astro preview",
     "test": "prisma generate && vitest run",
     "studio": "prisma studio --browser none --port 5555",
